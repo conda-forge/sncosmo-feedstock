@@ -30,7 +30,7 @@ requirements:
     - cython
   run:
     - python
-    - astropy-base >=5.0
+    - astropy-base >=5.3
     - extinction >=0.4.6
     - h5py >=3.11
     - looseversion >=1.0.0
