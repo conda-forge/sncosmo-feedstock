@@ -1,5 +1,5 @@
 {% set name = "sncosmo" %}
-{% set version = "2.13.3" %}
+{% set version = "2.13.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 117b7ba9adc6d7e38341509acb896e1a6d0c5c4b0466f3e2b8ff144ba0302683
+  sha256: 78735648173d4f42878cd4de7bfc768508c4eadbff4bc7846153ebdcd0e1dee4
 
 build:
   number: 0
